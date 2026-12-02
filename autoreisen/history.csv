@@ -135,3 +135,7 @@ checked_at,user,booking,supplier,group,model,price_eur,paid_eur,cheapest,alerted
 2026-11-30 21:02,Growing,tenerife_south 2026-12-20,topcar,B,KIA RIO,1410.17,663.00,no,no
 2026-11-30 21:02,Ilke,tenerife_south 2026-12-20,autoreisen,C,Seat Ibiza 5P,663.28,663.00,yes,no
 2026-11-30 21:02,Ilke,tenerife_south 2026-12-20,topcar,B,KIA RIO,1410.17,663.00,no,no
+2026-12-02 05:36,Growing,tenerife_south 2026-12-20,autoreisen,C,Seat Ibiza 5P,663.28,663.00,yes,no
+2026-12-02 05:36,Growing,tenerife_south 2026-12-20,topcar,B,KIA RIO,1410.17,663.00,no,no
+2026-12-02 05:36,Ilke,tenerife_south 2026-12-20,autoreisen,C,Seat Ibiza 5P,663.28,663.00,yes,no
+2026-12-02 05:36,Ilke,tenerife_south 2026-12-20,topcar,B,KIA RIO,1410.17,663.00,no,no
